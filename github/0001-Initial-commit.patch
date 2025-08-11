@@ -1,0 +1,31 @@
+From a37c95a056a31cae4a85437b78426da4cbb1d55d Mon Sep 17 00:00:00 2001
+From: Pavani <pavanibunny122@gmail.com>
+Date: Tue, 29 Jul 2025 11:45:01 +0530
+Subject: [PATCH] Initial commit
+
+---
+ index.html  | 0
+ layout.xml  | 0
+ notes.txt   | 0
+ sample.java | 0
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+ create mode 100644 layout.xml
+ create mode 100644 notes.txt
+ create mode 100644 sample.java
+
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/layout.xml b/layout.xml
+new file mode 100644
+index 0000000..e69de29
+diff --git a/notes.txt b/notes.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/sample.java b/sample.java
+new file mode 100644
+index 0000000..e69de29
+-- 
+2.50.1.windows.1
+
